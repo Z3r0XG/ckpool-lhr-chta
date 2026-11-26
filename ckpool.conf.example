@@ -1,0 +1,11 @@
+{
+"btcd" : [
+	{
+		"url" : "localhost:8536",
+		"auth" : "user",
+		"pass" : "pass",
+		"notify" : true
+	}
+],
+"logdir" : "logs"
+}
